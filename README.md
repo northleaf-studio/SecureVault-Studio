@@ -9,7 +9,7 @@
 
 ## 🚀 Demo
 
-**[🔗 Try it Live](https://bharathk2498.github.io/SecureVault-Studio)**
+**[🔗 Try it Live](https://northleaf-studio.github.io/SecureVault-Studio)**
 
 ![SecureVault Studio Demo](assets/images/demo.gif)
 
